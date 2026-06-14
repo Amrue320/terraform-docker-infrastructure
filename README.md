@@ -133,6 +133,11 @@ Terraform provisions a dedicated Docker network to enable communication between 
 * Provides backend API functionality
 * Connected to the shared Docker network
 
+## Screenshots
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ef30eb3e-481a-4ff2-a4ab-6f6411b05596" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e8b82b5-9c49-4833-b1d1-81af7faa46a1" />
+
+
 ### MySQL Container
 
 * Database service
